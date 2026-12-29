@@ -1,40 +1,38 @@
-# Hi, I'm Anurag Kumar! 👋  
-🚀 AI & Machine Learning Enthusiast | Python | NLP | Cloud Deployment  
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Anurag%20Kumar&fontSize=60&fontColor=ffffff&desc=AI%2FML%20and%20Full-Stack%20Developer&descAlignY=68" width="100%" alt="Anurag Kumar, AI/ML and Full-Stack Developer"/>
+</p>
 
-## 🔥 About Me  
-- 🔭 Currently working on AI-powered projects  
-- 💡 Exploring Deep Learning, Transformers, and Cloud AI  
-- 🌍 Open to collaborations on AI & ML projects  
-- 📫 Reach me at: **anuragkumar87310@gmail.com**  
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Building+RAG+and+AI+agent+apps;FastAPI+%2B+React+developer;Exploring+computer+vision+and+NLP" alt="What I work on"/>
+</p>
 
-## 🛠️ Tech Stack  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)  
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)  
+<p align="center">
+  <a href="https://linkedin.com/in/anurag-kumar45"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:anuragkumar87310@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-## 📌 Featured Projects  
-🚀 **[AI-ML Based De-hazing Algorithm](https://github.com/Anurag454545/Dehazing-AI)**  
-Developed an AI-powered algorithm to enhance image clarity by removing haze, utilizing deep learning techniques.
+## 👋 About me
 
-📊 **[House Price Prediction](https://github.com/Anurag454545/HousePrice-ML)**  
-Created a machine learning model to predict house prices based on various features, achieving high accuracy.
+- 🔭 I build AI-powered applications, mostly in Python and JavaScript
+- 🌱 Exploring deep learning, transformers and cloud AI
+- 🤝 Open to collaborating on AI/ML projects
 
-🛡️ **[Income Tax Fraud Detection](https://github.com/Anurag454545/TaxFraud-ML)**  
-Implemented a system to detect tax fraud using advanced ML algorithms, improving fraud detection rates.
+## 🛠️ Tech stack
 
-🤖 **[Fake News Detection using NLP](https://github.com/Anurag454545/FakeNews-NLP)**  
-Developed a robust NLP model to identify and classify fake news articles with high precision.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,tensorflow,pytorch,sklearn,opencv,fastapi,flask,react,nodejs,express,mongodb,sqlite,aws,docker,git&perline=8" alt="Python, JavaScript, TensorFlow, PyTorch, scikit-learn, OpenCV, FastAPI, Flask, React, Node.js, Express, MongoDB, SQLite, AWS, Docker, Git"/>
+</p>
 
-💬 **[AI Chatbot using Transformers](https://github.com/Anurag454545/AI-Chatbot)**  
-Built an intelligent chatbot leveraging transformer models to provide accurate and context-aware responses.
+## 🚀 Featured projects
 
-## 📈 GitHub Stats  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Anurag454545&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Anurag454545&layout=compact&theme=radical)  
+| Project | What it does | Built with |
+|---|---|---|
+| ✈️ [**Aviation Research Tool**](https://github.com/Anurag454545/Airman-rag) | Answers questions strictly from an aviation regulations document | RAG, Python |
+| 🏨 [**Mehman AI Guest Agent**](https://github.com/Anurag454545/mehman-ai-agent) | Hotel guest agent with grounded search and availability checks | FastAPI, SQLite |
+| 🎤 [**Mock Interview System**](https://github.com/Anurag454545/langgraph-mock-interview) | Generates interview questions and gives feedback on answers | LangGraph, FastAPI, React |
+| 💞 [**Coy Discover**](https://github.com/Anurag454545/-coy-discover) | Mobile-first swipe discovery with mutual matching | React, Express |
+| 🖐️ [**Hand Tracking Danger Zone**](https://github.com/Anurag454545/hand-tracking-danger-zone) | Warns in real time when a hand nears a virtual object | OpenCV, Python |
 
-## 📫 Connect with Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/anurag-kumar45)  
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Anurag454545)  
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/your_twitter_handle)  
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt=""/>
+</p>
